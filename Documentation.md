@@ -1,3 +1,7 @@
+## Table of content
+
+* [NUMBERS](#numbers)
+
 ## NUMBERS
 
 * [isNumberSimple](#isnumbersimple)
