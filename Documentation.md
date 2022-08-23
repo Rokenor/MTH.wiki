@@ -1,17 +1,20 @@
 ## NUMBERS
 
-* [isNumberSimple][isnumbersimple]
+* [isNumberSimple](#markdown-header-isnumbersimple)
 * [getNextSimpleNumber](link)
 * [factoringANumber](link)
 
-### isNumberSimple(#isnumbersimple)
+M
+
+M
+
+M
+
+M
+### isNumberSimple
 
 Method for checking number: is simple or not
 
 **Required parameter:** number
 
 **Return parameter:** boolean
-
-
-[sft]
-[Reference to this section](#sft)
