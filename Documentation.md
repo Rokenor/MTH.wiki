@@ -6,7 +6,8 @@
 
 * [isNumberSimple](#isnumbersimple)
 * [getNextSimpleNumber](#getnextsimplenumber)
-* [factoringANumber](link)
+* [factoringANumber](#factoringanumber)
+* [getDivisorsANumber](#getdivisorsanumber)
 
 ### isNumberSimple
 
@@ -30,4 +31,12 @@ Method to factorize a number into simple factors
 
 **Required parameter:** number
 
-**Return parameter:** numbers[]
+**Return parameter:** number[]
+
+### getDivisorsANumber
+
+Method to get all divisors of a number
+
+**Required parameter:** number
+
+**Return parameter:** number[]
